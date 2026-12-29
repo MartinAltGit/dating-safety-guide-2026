@@ -28,7 +28,9 @@ function pickId(obj) {
 
 function pickClick(obj) {
   if (!obj || typeof obj !== 'object') return null;
-  for (const k of ['aff_sub', 'sub_id', 'subid', 'click_id', 's2']) {
+  // Since the offer rewiring, aff_sub carries the page slug and the per-click
+  // UUID is sent as aff_sub3. Older clicks still carry the UUID in aff_sub.
+  for (const k of ['aff_sub3', 'aff_sub', 'sub_id', 'subid', 'click_id', 's2']) {
     const v = obj[k];
     if (v && /^[0-9a-fA-F-]{36}$/.test(String(v))) return String(v);
   }

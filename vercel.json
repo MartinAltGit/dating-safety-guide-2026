@@ -1,31 +1,2518 @@
 {
   "rewrites": [
-    { "source": "/safety/:path*", "destination": "/:path*" },
-    { "source": "/safety", "destination": "/index.html" },
-    { "source": "/go", "destination": "/api/go" },
-    { "source": "/pb", "destination": "/api/pb" }
+    {
+      "source": "/safety/:path*",
+      "destination": "/:path*"
+    },
+    {
+      "source": "/safety",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/go",
+      "destination": "/api/go"
+    },
+    {
+      "source": "/pb",
+      "destination": "/api/pb"
+    }
   ],
   "redirects": [
-    { "source": "/favicon-32x32.png", "destination": "/favicon-32.png", "permanent": true },
-    { "source": "/favicon-16x16.png", "destination": "/favicon-32.png", "permanent": true },
-    { "source": "/favicon.ico", "destination": "/favicon.svg", "permanent": false },
-    { "source": "/og-image.png", "destination": "/og-image.jpg", "permanent": true },
-    { "source": "/cancel", "destination": "/how-to-cancel-dating-apps.html", "permanent": true },
-    { "source": "/cancel/", "destination": "/how-to-cancel-dating-apps.html", "permanent": true },
-    { "source": "/cancel/index.html", "destination": "/how-to-cancel-dating-apps.html", "permanent": true },
-    { "source": "/cancel/tinder.html", "destination": "/how-to-cancel-tinder.html", "permanent": true },
-    { "source": "/cancel/bumble.html", "destination": "/how-to-cancel-bumble.html", "permanent": true },
-    { "source": "/cancel/hinge.html", "destination": "/how-to-cancel-hinge.html", "permanent": true },
-    { "source": "/cancel/refund.html", "destination": "/refund.html", "permanent": true },
-    { "source": "/cancel/pricing.html", "destination": "/pricing.html", "permanent": true },
-    { "source": "/cancel/faq.html", "destination": "/how-to-cancel-dating-apps.html", "permanent": true },
-    { "source": "/cancel/stop-charges.html", "destination": "/how-to-cancel-dating-apps.html", "permanent": true },
-    { "source": "/cancel/badoo.html", "destination": "/how-to-cancel-dating-apps.html", "permanent": true }
+    {
+      "source": "/favicon-32x32.png",
+      "destination": "/favicon-32.png",
+      "permanent": true
+    },
+    {
+      "source": "/favicon-16x16.png",
+      "destination": "/favicon-32.png",
+      "permanent": true
+    },
+    {
+      "source": "/favicon.ico",
+      "destination": "/favicon.svg",
+      "permanent": false
+    },
+    {
+      "source": "/og-image.png",
+      "destination": "/og-image.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/cancel",
+      "destination": "/how-to-cancel-dating-apps.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancel/",
+      "destination": "/how-to-cancel-dating-apps.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancel/index.html",
+      "destination": "/how-to-cancel-dating-apps.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancel/tinder.html",
+      "destination": "/how-to-cancel-tinder.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancel/bumble.html",
+      "destination": "/how-to-cancel-bumble.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancel/hinge.html",
+      "destination": "/how-to-cancel-hinge.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancel/refund.html",
+      "destination": "/refund.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancel/pricing.html",
+      "destination": "/pricing.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancel/faq.html",
+      "destination": "/how-to-cancel-dating-apps.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancel/stop-charges.html",
+      "destination": "/how-to-cancel-dating-apps.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancel/badoo.html",
+      "destination": "/how-to-cancel-dating-apps.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scams",
+      "destination": "/romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scams/",
+      "destination": "/romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-scripts",
+      "destination": "/romance-scam-scripts.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-scripts/",
+      "destination": "/romance-scam-scripts.html",
+      "permanent": true
+    },
+    {
+      "source": "/is-online-dating-safe",
+      "destination": "/is-online-dating-safe.html",
+      "permanent": true
+    },
+    {
+      "source": "/is-online-dating-safe/",
+      "destination": "/is-online-dating-safe.html",
+      "permanent": true
+    },
+    {
+      "source": "/video-chat-safety",
+      "destination": "/video-chat-safety.html",
+      "permanent": true
+    },
+    {
+      "source": "/video-chat-safety/",
+      "destination": "/video-chat-safety.html",
+      "permanent": true
+    },
+    {
+      "source": "/pig-butchering-scam",
+      "destination": "/pig-butchering-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/pig-butchering-scam/",
+      "destination": "/pig-butchering-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-red-flags-checklist",
+      "destination": "/romance-scam-red-flags-checklist.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-red-flags-checklist/",
+      "destination": "/romance-scam-red-flags-checklist.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-red-flags",
+      "destination": "/dating-red-flags.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-red-flags/",
+      "destination": "/dating-red-flags.html",
+      "permanent": true
+    },
+    {
+      "source": "/online-dating-scams",
+      "destination": "/online-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/online-dating-scams/",
+      "destination": "/online-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-a-romance-scam",
+      "destination": "/what-is-a-romance-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-a-romance-scam/",
+      "destination": "/what-is-a-romance-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-scams",
+      "destination": "/online-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-scams/",
+      "destination": "/online-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-fraud",
+      "destination": "/romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-fraud/",
+      "destination": "/romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/what-are-romance-scams",
+      "destination": "/what-is-a-romance-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/what-are-romance-scams/",
+      "destination": "/what-is-a-romance-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-pig-butchering",
+      "destination": "/pig-butchering-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-pig-butchering/",
+      "destination": "/pig-butchering-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancel-dating-apps",
+      "destination": "/how-to-cancel-dating-apps.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancel-dating-apps/",
+      "destination": "/how-to-cancel-dating-apps.html",
+      "permanent": true
+    },
+    {
+      "source": "/relationship-scams",
+      "destination": "/relationship-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/relationship-scams/",
+      "destination": "/relationship-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-examples",
+      "destination": "/romance-scam-examples.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-examples/",
+      "destination": "/romance-scam-examples.html",
+      "permanent": true
+    },
+    {
+      "source": "/signs-of-romance-scams",
+      "destination": "/romance-scam-red-flags-checklist.html",
+      "permanent": true
+    },
+    {
+      "source": "/signs-of-romance-scams/",
+      "destination": "/romance-scam-red-flags-checklist.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-avoid-romance-scams",
+      "destination": "/romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-avoid-romance-scams/",
+      "destination": "/romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-and-romance-scams",
+      "destination": "/dating-and-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-and-romance-scams/",
+      "destination": "/dating-and-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/online-dating-safety",
+      "destination": "/is-online-dating-safe.html",
+      "permanent": true
+    },
+    {
+      "source": "/online-dating-safety/",
+      "destination": "/is-online-dating-safe.html",
+      "permanent": true
+    },
+    {
+      "source": "/report-romance-scam",
+      "destination": "/how-to-report-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/report-romance-scam/",
+      "destination": "/how-to-report-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-sextortion",
+      "destination": "/what-is-sextortion.html",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-sextortion/",
+      "destination": "/what-is-sextortion.html",
+      "permanent": true
+    },
+    {
+      "source": "/sextortion",
+      "destination": "/what-is-sextortion.html",
+      "permanent": true
+    },
+    {
+      "source": "/sextortion/",
+      "destination": "/what-is-sextortion.html",
+      "permanent": true
+    },
+    {
+      "source": "/sextortion-help",
+      "destination": "/sextortion-help.html",
+      "permanent": true
+    },
+    {
+      "source": "/sextortion-help/",
+      "destination": "/sextortion-help.html",
+      "permanent": true
+    },
+    {
+      "source": "/online-blackmail",
+      "destination": "/online-blackmail.html",
+      "permanent": true
+    },
+    {
+      "source": "/online-blackmail/",
+      "destination": "/online-blackmail.html",
+      "permanent": true
+    },
+    {
+      "source": "/webcam-blackmail",
+      "destination": "/webcam-blackmail.html",
+      "permanent": true
+    },
+    {
+      "source": "/webcam-blackmail/",
+      "destination": "/webcam-blackmail.html",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-catfishing",
+      "destination": "/what-is-catfishing.html",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-catfishing/",
+      "destination": "/what-is-catfishing.html",
+      "permanent": true
+    },
+    {
+      "source": "/catfishing",
+      "destination": "/what-is-catfishing.html",
+      "permanent": true
+    },
+    {
+      "source": "/catfishing/",
+      "destination": "/what-is-catfishing.html",
+      "permanent": true
+    },
+    {
+      "source": "/catfishing-scam",
+      "destination": "/catfishing-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/catfishing-scam/",
+      "destination": "/catfishing-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/military-romance-scams",
+      "destination": "/military-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/military-romance-scams/",
+      "destination": "/military-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/army-romance-scams",
+      "destination": "/military-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/army-romance-scams/",
+      "destination": "/military-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/military-love-scams",
+      "destination": "/military-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/military-love-scams/",
+      "destination": "/military-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/military-dating-scams",
+      "destination": "/military-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/military-dating-scams/",
+      "destination": "/military-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-app-scams",
+      "destination": "/dating-app-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-app-scams/",
+      "destination": "/dating-app-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-website-scams",
+      "destination": "/dating-website-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-website-scams/",
+      "destination": "/dating-website-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/get-money-back-from-scam",
+      "destination": "/get-money-back-from-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/get-money-back-from-scam/",
+      "destination": "/get-money-back-from-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-get-money-back-from-scam",
+      "destination": "/get-money-back-from-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-get-money-back-from-scam/",
+      "destination": "/get-money-back-from-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/scam-recovery",
+      "destination": "/get-money-back-from-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/scam-recovery/",
+      "destination": "/get-money-back-from-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/scam-phone-numbers",
+      "destination": "/scam-phone-numbers.html",
+      "permanent": true
+    },
+    {
+      "source": "/scam-phone-numbers/",
+      "destination": "/scam-phone-numbers.html",
+      "permanent": true
+    },
+    {
+      "source": "/scam-text-messages",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/scam-text-messages/",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/sms-scams",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/sms-scams/",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/text-scams",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/text-scams/",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/elderly-scams",
+      "destination": "/elderly-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/elderly-scams/",
+      "destination": "/elderly-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/elderly-scam",
+      "destination": "/elderly-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/elderly-scam/",
+      "destination": "/elderly-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/senior-scams",
+      "destination": "/elderly-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/senior-scams/",
+      "destination": "/elderly-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/report-dating-scammer",
+      "destination": "/report-dating-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/report-dating-scammer/",
+      "destination": "/report-dating-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/scam-recovery.html",
+      "destination": "/get-money-back-from-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-get-money-back-from-scam.html",
+      "destination": "/get-money-back-from-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-checklist",
+      "destination": "/romance-scam-red-flags-checklist.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-checklist/",
+      "destination": "/romance-scam-red-flags-checklist.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-checklist.html",
+      "destination": "/romance-scam-red-flags-checklist.html",
+      "permanent": true
+    },
+    {
+      "source": "/senior-scams.html",
+      "destination": "/elderly-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-scams.html",
+      "destination": "/online-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-fraud.html",
+      "destination": "/romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/what-are-romance-scams.html",
+      "destination": "/what-is-a-romance-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/signs-of-romance-scams.html",
+      "destination": "/romance-scam-red-flags-checklist.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-avoid-romance-scams.html",
+      "destination": "/romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-pig-butchering.html",
+      "destination": "/pig-butchering-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancel-dating-apps.html",
+      "destination": "/how-to-cancel-dating-apps.html",
+      "permanent": true
+    },
+    {
+      "source": "/report-romance-scam.html",
+      "destination": "/how-to-report-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/online-dating-safety.html",
+      "destination": "/is-online-dating-safe.html",
+      "permanent": true
+    },
+    {
+      "source": "/crypto-romance-scams",
+      "destination": "/crypto-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/crypto-romance-scams/",
+      "destination": "/crypto-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-handle-sextortion",
+      "destination": "/sextortion-help.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-handle-sextortion/",
+      "destination": "/sextortion-help.html",
+      "permanent": true
+    },
+    {
+      "source": "/victims-of-sextortion",
+      "destination": "/sextortion-help.html",
+      "permanent": true
+    },
+    {
+      "source": "/victims-of-sextortion/",
+      "destination": "/sextortion-help.html",
+      "permanent": true
+    },
+    {
+      "source": "/gift-card-scams",
+      "destination": "/gift-card-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/gift-card-scams/",
+      "destination": "/gift-card-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/gift-card-scam",
+      "destination": "/gift-card-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/gift-card-scam/",
+      "destination": "/gift-card-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/amazon-gift-card-scam",
+      "destination": "/gift-card-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/amazon-gift-card-scam/",
+      "destination": "/gift-card-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/gift-card-scam.html",
+      "destination": "/gift-card-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-gift-cards.html",
+      "destination": "/gift-card-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-gift-cards",
+      "destination": "/gift-card-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-gift-cards/",
+      "destination": "/gift-card-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-recovery.html",
+      "destination": "/get-money-back-from-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-recovery",
+      "destination": "/get-money-back-from-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-recovery/",
+      "destination": "/get-money-back-from-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-military-romance-scam.html",
+      "destination": "/military-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/army-romance-scam.html",
+      "destination": "/military-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/military-dating-scams.html",
+      "destination": "/military-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/senior-dating-scams",
+      "destination": "/senior-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/senior-dating-scams/",
+      "destination": "/senior-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/elderly-dating-scams",
+      "destination": "/senior-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/elderly-dating-scams/",
+      "destination": "/senior-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/elderly-dating-scams.html",
+      "destination": "/senior-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/senior-romance-scams",
+      "destination": "/senior-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/senior-romance-scams/",
+      "destination": "/senior-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/senior-romance-scams.html",
+      "destination": "/senior-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scams-elderly",
+      "destination": "/senior-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scams-elderly/",
+      "destination": "/senior-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scams-elderly.html",
+      "destination": "/senior-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/elder-scams",
+      "destination": "/elderly-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/elder-scams/",
+      "destination": "/elderly-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/elder-scams.html",
+      "destination": "/elderly-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/whatsapp-dating-scam",
+      "destination": "/whatsapp-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/whatsapp-dating-scam/",
+      "destination": "/whatsapp-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/whatsapp-dating-scams",
+      "destination": "/whatsapp-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/whatsapp-dating-scams/",
+      "destination": "/whatsapp-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/whatsapp-dating-scams.html",
+      "destination": "/whatsapp-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/telegram-dating-scam",
+      "destination": "/whatsapp-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/telegram-dating-scam/",
+      "destination": "/whatsapp-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/telegram-dating-scam.html",
+      "destination": "/whatsapp-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/telegram-dating-scams",
+      "destination": "/whatsapp-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/telegram-dating-scams/",
+      "destination": "/whatsapp-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/telegram-dating-scams.html",
+      "destination": "/whatsapp-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-scam-whatsapp",
+      "destination": "/whatsapp-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-scam-whatsapp/",
+      "destination": "/whatsapp-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-scam-whatsapp.html",
+      "destination": "/whatsapp-dating-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/ai-dating-scams",
+      "destination": "/ai-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ai-dating-scams/",
+      "destination": "/ai-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ai-dating-scam",
+      "destination": "/ai-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ai-dating-scam/",
+      "destination": "/ai-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ai-dating-scam.html",
+      "destination": "/ai-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/deepfake-dating-scam",
+      "destination": "/ai-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/deepfake-dating-scam/",
+      "destination": "/ai-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/deepfake-dating-scam.html",
+      "destination": "/ai-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ai-romance-scam",
+      "destination": "/ai-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ai-romance-scam/",
+      "destination": "/ai-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ai-romance-scam.html",
+      "destination": "/ai-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/scam-text-message",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/scam-text-message/",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/scam-text-message.html",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-text-messages",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-text-messages/",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-text-messages.html",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-scam-text-messages",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-scam-text-messages/",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-scam-text-messages.html",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-scam-texts",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-scam-texts/",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-scam-texts.html",
+      "destination": "/scam-text-messages.html",
+      "permanent": true
+    },
+    {
+      "source": "/ai-romance-scams",
+      "destination": "/ai-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ai-romance-scams/",
+      "destination": "/ai-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/deepfake-dating-scams",
+      "destination": "/ai-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/deepfake-dating-scams/",
+      "destination": "/ai-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/facebook-dating-scams",
+      "destination": "/facebook-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/facebook-dating-scams/",
+      "destination": "/facebook-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/facebook-dating-scam",
+      "destination": "/facebook-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/facebook-dating-scam/",
+      "destination": "/facebook-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/facebook-dating-scam.html",
+      "destination": "/facebook-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/facebook-romance-scams",
+      "destination": "/facebook-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/facebook-romance-scams/",
+      "destination": "/facebook-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/facebook-romance-scams.html",
+      "destination": "/facebook-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/messenger-dating-scams",
+      "destination": "/facebook-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/messenger-dating-scams/",
+      "destination": "/facebook-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/messenger-dating-scams.html",
+      "destination": "/facebook-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/facebook-messenger-scams",
+      "destination": "/facebook-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/facebook-messenger-scams/",
+      "destination": "/facebook-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/facebook-messenger-scams.html",
+      "destination": "/facebook-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-spot-a-catfish",
+      "destination": "/what-is-catfishing.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-spot-a-catfish/",
+      "destination": "/what-is-catfishing.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-spot-a-catfish.html",
+      "destination": "/what-is-catfishing.html",
+      "permanent": true
+    },
+    {
+      "source": "/spot-a-catfish",
+      "destination": "/what-is-catfishing.html",
+      "permanent": true
+    },
+    {
+      "source": "/spot-a-catfish/",
+      "destination": "/what-is-catfishing.html",
+      "permanent": true
+    },
+    {
+      "source": "/spot-a-catfish.html",
+      "destination": "/what-is-catfishing.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-dating-profiles",
+      "destination": "/catfishing-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-dating-profiles/",
+      "destination": "/catfishing-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-dating-profiles.html",
+      "destination": "/catfishing-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-dating-profile",
+      "destination": "/catfishing-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-dating-profile/",
+      "destination": "/catfishing-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-dating-profile.html",
+      "destination": "/catfishing-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/catfish-scam",
+      "destination": "/catfishing-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/catfish-scam/",
+      "destination": "/catfishing-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/catfish-scam.html",
+      "destination": "/catfishing-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/tinder-scams",
+      "destination": "/tinder-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/tinder-scams/",
+      "destination": "/tinder-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/tinder-scam",
+      "destination": "/tinder-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/tinder-scam/",
+      "destination": "/tinder-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/tinder-scam.html",
+      "destination": "/tinder-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/is-tinder-safe",
+      "destination": "/tinder-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/is-tinder-safe/",
+      "destination": "/tinder-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/is-tinder-safe.html",
+      "destination": "/tinder-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/bumble-scams",
+      "destination": "/dating-app-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/bumble-scams/",
+      "destination": "/dating-app-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/bumble-scams.html",
+      "destination": "/dating-app-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/hinge-scams",
+      "destination": "/dating-app-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/hinge-scams/",
+      "destination": "/dating-app-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/hinge-scams.html",
+      "destination": "/dating-app-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-verify-someone-online",
+      "destination": "/how-to-verify-someone-online.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-verify-someone-online/",
+      "destination": "/how-to-verify-someone-online.html",
+      "permanent": true
+    },
+    {
+      "source": "/reverse-image-search-dating.html",
+      "destination": "/how-to-verify-someone-online.html",
+      "permanent": true
+    },
+    {
+      "source": "/reverse-image-search-dating",
+      "destination": "/how-to-verify-someone-online.html",
+      "permanent": true
+    },
+    {
+      "source": "/reverse-image-search-dating/",
+      "destination": "/how-to-verify-someone-online.html",
+      "permanent": true
+    },
+    {
+      "source": "/verify-dating-profile.html",
+      "destination": "/how-to-verify-someone-online.html",
+      "permanent": true
+    },
+    {
+      "source": "/verify-dating-profile",
+      "destination": "/how-to-verify-someone-online.html",
+      "permanent": true
+    },
+    {
+      "source": "/verify-dating-profile/",
+      "destination": "/how-to-verify-someone-online.html",
+      "permanent": true
+    },
+    {
+      "source": "/instagram-dating-scams",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/instagram-dating-scams/",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/instagram-dating-scam",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/instagram-dating-scam/",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/instagram-dating-scam.html",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/instagram-romance-scams",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/instagram-romance-scams/",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/instagram-romance-scams.html",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/instagram-romance-scam",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/instagram-romance-scam/",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/instagram-romance-scam.html",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/snapchat-dating-scam",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/snapchat-dating-scam/",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/snapchat-dating-scam.html",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/snapchat-dating-scams",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/snapchat-dating-scams/",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/snapchat-dating-scams.html",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/discord-dating-scam",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/discord-dating-scam/",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/discord-dating-scam.html",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/discord-dating-scams",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/discord-dating-scams/",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/discord-dating-scams.html",
+      "destination": "/instagram-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-dating-scams",
+      "destination": "/linkedin-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-dating-scams/",
+      "destination": "/linkedin-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-dating-scam",
+      "destination": "/linkedin-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-dating-scam/",
+      "destination": "/linkedin-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-dating-scam.html",
+      "destination": "/linkedin-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-romance-scams",
+      "destination": "/linkedin-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-romance-scams/",
+      "destination": "/linkedin-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-romance-scams.html",
+      "destination": "/linkedin-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-romance-scam",
+      "destination": "/linkedin-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-romance-scam/",
+      "destination": "/linkedin-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-romance-scam.html",
+      "destination": "/linkedin-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-scam-dating",
+      "destination": "/linkedin-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-scam-dating/",
+      "destination": "/linkedin-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-scam-dating.html",
+      "destination": "/linkedin-dating-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-scam",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-scam/",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-scams",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-scams/",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-scams.html",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-romance-scam",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-romance-scam/",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-romance-scam.html",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-romance-scams",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-romance-scams/",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-romance-scams.html",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-dating-scam",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-dating-scam/",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-dating-scam.html",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-dating-scams",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-dating-scams/",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/oil-rig-dating-scams.html",
+      "destination": "/oil-rig-scam.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-stories",
+      "destination": "/romance-scam-stories.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-stories/",
+      "destination": "/romance-scam-stories.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-story",
+      "destination": "/romance-scam-stories.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-story/",
+      "destination": "/romance-scam-stories.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-story.html",
+      "destination": "/romance-scam-stories.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-scam-stories",
+      "destination": "/romance-scam-stories.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-scam-stories/",
+      "destination": "/romance-scam-stories.html",
+      "permanent": true
+    },
+    {
+      "source": "/dating-scam-stories.html",
+      "destination": "/romance-scam-stories.html",
+      "permanent": true
+    },
+    {
+      "source": "/customs-fee-scams",
+      "destination": "/customs-fee-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/customs-fee-scams/",
+      "destination": "/customs-fee-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/customs-fee-scam",
+      "destination": "/customs-fee-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/customs-fee-scam/",
+      "destination": "/customs-fee-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/customs-fee-scam.html",
+      "destination": "/customs-fee-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/shipping-fee-scams",
+      "destination": "/customs-fee-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/shipping-fee-scams/",
+      "destination": "/customs-fee-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/shipping-fee-scams.html",
+      "destination": "/customs-fee-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/advance-fee-dating-scams",
+      "destination": "/customs-fee-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/advance-fee-dating-scams/",
+      "destination": "/customs-fee-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/advance-fee-dating-scams.html",
+      "destination": "/customs-fee-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/zelle-scams",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/zelle-scams/",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/zelle-scam",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/zelle-scam/",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/zelle-scam.html",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/cash-app-scams",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/cash-app-scams/",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/cash-app-scams.html",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/cash-app-scam",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/cash-app-scam/",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/cash-app-scam.html",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/venmo-scams",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/venmo-scams/",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/venmo-scams.html",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/venmo-scam",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/venmo-scam/",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/venmo-scam.html",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/i-sent-money-to-a-scammer",
+      "destination": "/i-sent-money-to-a-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/i-sent-money-to-a-scammer/",
+      "destination": "/i-sent-money-to-a-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/sent-money-to-scammer",
+      "destination": "/i-sent-money-to-a-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/sent-money-to-scammer/",
+      "destination": "/i-sent-money-to-a-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/sent-money-to-scammer.html",
+      "destination": "/i-sent-money-to-a-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/i-paid-a-scammer",
+      "destination": "/i-sent-money-to-a-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/i-paid-a-scammer/",
+      "destination": "/i-sent-money-to-a-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/i-paid-a-scammer.html",
+      "destination": "/i-sent-money-to-a-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/paypal-scams",
+      "destination": "/paypal-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/paypal-scams/",
+      "destination": "/paypal-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/paypal-dating-scam",
+      "destination": "/paypal-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/paypal-dating-scam/",
+      "destination": "/paypal-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/paypal-dating-scam.html",
+      "destination": "/paypal-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/paypal-romance-scam",
+      "destination": "/paypal-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/paypal-romance-scam/",
+      "destination": "/paypal-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/paypal-romance-scam.html",
+      "destination": "/paypal-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/paypal-friends-and-family-scam",
+      "destination": "/paypal-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/paypal-friends-and-family-scam/",
+      "destination": "/paypal-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/paypal-friends-and-family-scam.html",
+      "destination": "/paypal-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/google-voice-scams",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/google-voice-scams/",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/google-voice-dating-scam",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/google-voice-dating-scam/",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/google-voice-dating-scam.html",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/voip-dating-scam",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/voip-dating-scam/",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/voip-dating-scam.html",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-phone-number-dating",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-phone-number-dating/",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-phone-number-dating.html",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/cashapp-scams",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/cashapp-scams/",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/cashapp-scams.html",
+      "destination": "/zelle-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/paypal-scam",
+      "destination": "/paypal-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/paypal-scam/",
+      "destination": "/paypal-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/paypal-scam.html",
+      "destination": "/paypal-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/google-voice-scam",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/google-voice-scam/",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/google-voice-scam.html",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/voip-scams",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/voip-scams/",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/voip-scams.html",
+      "destination": "/google-voice-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/western-union-scams",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/western-union-scams/",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/western-union-scam",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/western-union-scam/",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/western-union-scam.html",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/moneygram-scams",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/moneygram-scams/",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/moneygram-scams.html",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/moneygram-scam",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/moneygram-scam/",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/moneygram-scam.html",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/wire-transfer-scams",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/wire-transfer-scams/",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/wire-transfer-scams.html",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/wire-transfer-scam",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/wire-transfer-scam/",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/wire-transfer-scam.html",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ria-money-transfer-scam",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ria-money-transfer-scam/",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ria-money-transfer-scam.html",
+      "destination": "/western-union-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/apple-pay-scams",
+      "destination": "/apple-pay-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/apple-pay-scams/",
+      "destination": "/apple-pay-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/apple-pay-scam",
+      "destination": "/apple-pay-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/apple-pay-scam/",
+      "destination": "/apple-pay-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/apple-pay-scam.html",
+      "destination": "/apple-pay-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/apple-cash-scams",
+      "destination": "/apple-pay-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/apple-cash-scams/",
+      "destination": "/apple-pay-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/apple-cash-scams.html",
+      "destination": "/apple-pay-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/apple-cash-scam",
+      "destination": "/apple-pay-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/apple-cash-scam/",
+      "destination": "/apple-pay-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/apple-cash-scam.html",
+      "destination": "/apple-pay-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-check-scams",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-check-scams/",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-check-scam",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-check-scam/",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-check-scam.html",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/cashiers-check-scam",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/cashiers-check-scam/",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/cashiers-check-scam.html",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/cashiers-check-scams",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/cashiers-check-scams/",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/cashiers-check-scams.html",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-cashiers-check",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-cashiers-check/",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/fake-cashiers-check.html",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/money-order-scam",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/money-order-scam/",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/money-order-scam.html",
+      "destination": "/fake-check-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/lottery-romance-scams",
+      "destination": "/lottery-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/lottery-romance-scams/",
+      "destination": "/lottery-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/lottery-romance-scam",
+      "destination": "/lottery-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/lottery-romance-scam/",
+      "destination": "/lottery-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/lottery-romance-scam.html",
+      "destination": "/lottery-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/inheritance-scam-dating",
+      "destination": "/lottery-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/inheritance-scam-dating/",
+      "destination": "/lottery-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/inheritance-scam-dating.html",
+      "destination": "/lottery-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/inheritance-romance-scam",
+      "destination": "/lottery-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/inheritance-romance-scam/",
+      "destination": "/lottery-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/inheritance-romance-scam.html",
+      "destination": "/lottery-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/lottery-scam-dating",
+      "destination": "/lottery-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/lottery-scam-dating/",
+      "destination": "/lottery-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/lottery-scam-dating.html",
+      "destination": "/lottery-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-spot-a-romance-scammer",
+      "destination": "/how-to-spot-a-romance-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-spot-a-romance-scammer/",
+      "destination": "/how-to-spot-a-romance-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/spot-a-romance-scammer",
+      "destination": "/how-to-spot-a-romance-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/spot-a-romance-scammer/",
+      "destination": "/how-to-spot-a-romance-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/spot-a-romance-scammer.html",
+      "destination": "/how-to-spot-a-romance-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scammer-signs",
+      "destination": "/how-to-spot-a-romance-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scammer-signs/",
+      "destination": "/how-to-spot-a-romance-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scammer-signs.html",
+      "destination": "/how-to-spot-a-romance-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/signs-of-a-romance-scammer",
+      "destination": "/how-to-spot-a-romance-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/signs-of-a-romance-scammer/",
+      "destination": "/how-to-spot-a-romance-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/signs-of-a-romance-scammer.html",
+      "destination": "/how-to-spot-a-romance-scammer.html",
+      "permanent": true
+    },
+    {
+      "source": "/bank-transfer-scams",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/bank-transfer-scams/",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/wire-fraud-romance",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/wire-fraud-romance/",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/wire-fraud-romance.html",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/bank-transfer-scam",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/bank-transfer-scam/",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/bank-transfer-scam.html",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ach-transfer-scam",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ach-transfer-scam/",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ach-transfer-scam.html",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/bank-wire-scam-dating",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/bank-wire-scam-dating/",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/bank-wire-scam-dating.html",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/wire-transfer-dating-scam",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/wire-transfer-dating-scam/",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/wire-transfer-dating-scam.html",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ach-romance-scam",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ach-romance-scam/",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/ach-romance-scam.html",
+      "destination": "/bank-transfer-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/pet-scam-romance",
+      "destination": "/pet-scam-romance.html",
+      "permanent": true
+    },
+    {
+      "source": "/pet-scam-romance/",
+      "destination": "/pet-scam-romance.html",
+      "permanent": true
+    },
+    {
+      "source": "/puppy-scam-dating",
+      "destination": "/pet-scam-romance.html",
+      "permanent": true
+    },
+    {
+      "source": "/puppy-scam-dating/",
+      "destination": "/pet-scam-romance.html",
+      "permanent": true
+    },
+    {
+      "source": "/puppy-scam-dating.html",
+      "destination": "/pet-scam-romance.html",
+      "permanent": true
+    },
+    {
+      "source": "/pet-shipping-scam",
+      "destination": "/pet-scam-romance.html",
+      "permanent": true
+    },
+    {
+      "source": "/pet-shipping-scam/",
+      "destination": "/pet-scam-romance.html",
+      "permanent": true
+    },
+    {
+      "source": "/pet-shipping-scam.html",
+      "destination": "/pet-scam-romance.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-pet-scam",
+      "destination": "/pet-scam-romance.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-pet-scam/",
+      "destination": "/pet-scam-romance.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-pet-scam.html",
+      "destination": "/pet-scam-romance.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-romance-scams-work",
+      "destination": "/how-romance-scams-work.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-romance-scams-work/",
+      "destination": "/how-romance-scams-work.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-do-romance-scams-work",
+      "destination": "/how-romance-scams-work.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-do-romance-scams-work/",
+      "destination": "/how-romance-scams-work.html",
+      "permanent": true
+    },
+    {
+      "source": "/how-do-romance-scams-work.html",
+      "destination": "/how-romance-scams-work.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-stages",
+      "destination": "/how-romance-scams-work.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-stages/",
+      "destination": "/how-romance-scams-work.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-stages.html",
+      "destination": "/how-romance-scams-work.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-process",
+      "destination": "/how-romance-scams-work.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-process/",
+      "destination": "/how-romance-scams-work.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-process.html",
+      "destination": "/how-romance-scams-work.html",
+      "permanent": true
+    }
   ],
   "headers": [
     {
       "source": "/(.*)\\.(css|js|svg|png|jpg|jpeg|webp|webmanifest)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
     }
   ]
 }

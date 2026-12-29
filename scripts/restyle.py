@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply editorial chrome to remaining Date Safely HTML pages."""
+"""Apply editorial chrome to remaining DateSafelyGuide HTML pages."""
 from __future__ import annotations
 
 import re
@@ -73,7 +73,7 @@ def header(current: str, prefix: str) -> str:
   <div class="header-inner">
     <a class="brand" href="{prefix}index.html">
       <span class="mark" aria-hidden="true"></span>
-      Date Safely<span class="brand-sub">Guide</span>
+      DateSafelyGuide
     </a>
     <nav class="nav" aria-label="Primary">
       {"".join(links)}
@@ -85,7 +85,7 @@ def header(current: str, prefix: str) -> str:
 def footer(prefix: str) -> str:
     return f"""<footer class="site-footer">
   <div class="wrap">
-    <a class="footer-brand" href="{prefix}index.html"><span class="mark" aria-hidden="true"></span> Date Safely</a>
+    <a class="footer-brand" href="{prefix}index.html"><span class="mark" aria-hidden="true"></span> DateSafelyGuide</a>
     <p class="age-line">18+ educational guide</p>
     <nav class="footer-nav" aria-label="Footer">
       <a href="{prefix}best-dating-apps-2026.html">Apps</a>

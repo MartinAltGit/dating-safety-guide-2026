@@ -1,4 +1,4 @@
-# Dating Safety Guide
+# DateSafelyGuide
 
 Independent 18+ editorial guide: what to check before paying for a dating app.
 
