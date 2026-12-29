@@ -13,6 +13,14 @@ module.exports = async (req, res) => {
   const src = String(req.query.src || 'direct').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 40) || 'direct';
   const ref = String(req.query.ref || '').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 40);
   const srcFull = ref ? src + '_from-' + ref : src;
+  const confirmed = req.query.c === '1' || req.query.confirm === '1';
+  res.setHeader('Cache-Control', 'no-store');
+  // Unqualified clicks (nav, sticky thumbs, bots) never hit the offer.
+  // compare.html is the only intentional door.
+  if (!confirmed) {
+    res.redirect(302, '/compare.html?src=' + encodeURIComponent(srcFull));
+    return;
+  }
   const ua = String(req.headers['user-agent'] || '').slice(0, 300);
   const geo = String(req.headers['x-vercel-ip-country'] || '').slice(0, 8);
   const ip = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim().slice(0, 45);
@@ -31,6 +39,5 @@ module.exports = async (req, res) => {
   });
 
   console.log(JSON.stringify({ event: 'CLICK', clickId, src: srcFull, geo, ip, ua: ua.slice(0, 120), ts }));
-  res.setHeader('Cache-Control', 'no-store');
   res.redirect(302, target);
 };

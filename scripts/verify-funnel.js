@@ -45,8 +45,14 @@ async function main() {
   const go = require(path.join(SITE_DIR, 'api', 'go.js'));
   const pb = require(path.join(SITE_DIR, 'api', 'pb.js'));
 
+  // 0. /go without confirm bounces to the compare landing (no offer click)
+  const { req: r0, res: s0 } = mockReqRes({ query: { src: 'sticky' }, headers: { 'user-agent': 'Mozilla/5.0' } });
+  await go(r0, s0);
+  check('/go unqualified 302 to compare', s0._status === 302 && String(s0._redirect).startsWith('/compare.html?'));
+  check('/go unqualified keeps src', String(s0._redirect).includes('src=sticky'));
+
   // 1. /go: 302 with unique aff_sub UUID + aff_sub2, no-store
-  const { req: r1, res: s1 } = mockReqRes({ query: { src: 'test' }, headers: { 'user-agent': 'Mozilla/5.0', 'x-forwarded-for': '1.2.3.4' } });
+  const { req: r1, res: s1 } = mockReqRes({ query: { src: 'test', c: '1' }, headers: { 'user-agent': 'Mozilla/5.0', 'x-forwarded-for': '1.2.3.4' } });
   await go(r1, s1);
   check('/go 302', s1._status === 302);
   check('/go aff_sub UUID', /aff_sub=[0-9a-f-]{36}/.test(s1._redirect));
@@ -57,14 +63,14 @@ async function main() {
   // 2. /go: 20 unique click IDs
   const ids = new Set();
   for (let i = 0; i < 20; i++) {
-    const { req, res } = mockReqRes({ query: { src: 'x' } });
+    const { req, res } = mockReqRes({ query: { src: 'x', c: '1' } });
     await go(req, res);
     ids.add(res._redirect.match(/aff_sub=([0-9a-f-]{36})/)[1]);
   }
   check('/go 20 unique click IDs', ids.size === 20);
 
   // 3. /go: src sanitization + ref folding
-  const { req: r3, res: s3 } = mockReqRes({ query: { src: 'yt_<b>', ref: 'cancel-tinder' } });
+  const { req: r3, res: s3 } = mockReqRes({ query: { src: 'yt_<b>', ref: 'cancel-tinder', c: '1' } });
   await go(r3, s3);
   check('/go sanitizes src', s3._redirect.includes('aff_sub2=yt_b_from-cancel-tinder'));
 
@@ -101,7 +107,7 @@ async function main() {
       check(`${site}/${p} crosslink w/ ref`, html.includes('pricing.html?ref=cancel-' + p));
     } else {
       check(`${site}/${p} agegate intact`, html.includes('agegate'));
-      check(`${site}/${p} /go CTA present`, html.includes('/go?src='));
+      check(`${site}/${p} monetization door`, html.includes('/go?src=') || html.includes('compare.html'));
       // ref-passthrough lives in site.js (loaded defer) rather than an inline
       // per-page script. Verify BOTH the loader is present and site.js has the
       // /go?src= ref-folding logic.
@@ -116,7 +122,7 @@ async function main() {
     const base = site === 'dating-cancel-guide'
       ? 'https://dating-cancel-guide.vercel.app'
       : 'https://dating-safety-guide.vercel.app';
-    const r = await fetch(base + '/go?src=verify-live', { redirect: 'manual' });
+    const r = await fetch(base + '/go?src=verify-live&c=1', { redirect: 'manual' });
     const loc = r.headers.get('location') || '';
     check('live /go 302', r.status === 302);
     check('live /go aff_sub UUID', /aff_sub=[0-9a-f-]{36}/.test(loc));
