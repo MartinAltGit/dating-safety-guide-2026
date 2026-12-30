@@ -26,3 +26,31 @@
     }
   });
 })();
+
+/* Lite YouTube embeds: load the youtube-nocookie iframe only after a click. */
+(function () {
+  var boxes = document.querySelectorAll('.yt-lite[data-video]');
+  for (var i = 0; i < boxes.length; i++) {
+    (function (box) {
+      var btn = box.querySelector('.yt-btn');
+      if (!btn) return;
+      btn.addEventListener('click', function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+        var id = box.getAttribute('data-video');
+        if (!/^[A-Za-z0-9_-]{11}$/.test(id)) return;
+        e.preventDefault();
+        var frame = box.querySelector('.yt-frame') || box;
+        var iframe = document.createElement('iframe');
+        iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+        iframe.title = (btn.getAttribute('aria-label') || 'YouTube video').replace(/^Play video: /, '');
+        iframe.loading = 'lazy';
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        iframe.allowFullscreen = true;
+        frame.innerHTML = '';
+        frame.appendChild(iframe);
+        iframe.focus();
+      });
+    })(boxes[i]);
+  }
+})();
