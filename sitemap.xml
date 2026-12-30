@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://www.datesafelyguide.com/compare.html</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.datesafelyguide.com/which-dating-app-is-right-for-you.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.datesafelyguide.com/which-dating-app-is-right-for-you.html</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://www.datesafelyguide.com/</loc>
     <lastmod>2026-12-29</lastmod>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://www.datesafelyguide.com/sitemap.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.datesafelyguide.com/complete-dating-app-safety-guide.html</loc>
@@ -108,7 +108,7 @@
   </url>
   <url>
     <loc>https://www.datesafelyguide.com/first-date-safety.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://www.datesafelyguide.com/images/first-date-cafe.jpg</image:loc></image:image>
   </url>
   <url>
@@ -436,7 +436,7 @@
   </url>
   <url>
     <loc>https://www.datesafelyguide.com/affiliate-disclosure.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -455,5 +455,10 @@
     <loc>https://www.datesafelyguide.com/safe-tinder-alternatives.html</loc>
     <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://www.datesafelyguide.com/images/phone-notebook.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.datesafelyguide.com/dating-sites-for-widows.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://www.datesafelyguide.com/images/first-date-cafe.jpg</image:loc></image:image>
   </url>
 </urlset>
