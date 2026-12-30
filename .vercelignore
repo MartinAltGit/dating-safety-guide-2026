@@ -1,0 +1,11 @@
+# Internal development files that must not be deployed or publicly served.
+/tests/
+/scripts/
+/CHANGES.md
+/DEPLOY.md
+/schema.sql
+
+# Preserve local configuration and secret exclusions.
+.git
+.vercel
+.env*
