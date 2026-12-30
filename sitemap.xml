@@ -340,7 +340,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.datesafelyguide.com/tinder-scams.html</loc><lastmod>2026-12-29</lastmod>
+    <loc>https://www.datesafelyguide.com/tinder-scams.html</loc><lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -460,5 +460,10 @@
     <loc>https://www.datesafelyguide.com/dating-sites-for-widows.html</loc>
     <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://www.datesafelyguide.com/images/first-date-cafe.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.datesafelyguide.com/is-tinder-safe.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://www.datesafelyguide.com/images/safety-checklist.jpg</image:loc></image:image>
   </url>
 </urlset>

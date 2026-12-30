@@ -1185,17 +1185,12 @@
     },
     {
       "source": "/is-tinder-safe",
-      "destination": "/tinder-scams.html",
+      "destination": "/is-tinder-safe.html",
       "permanent": true
     },
     {
       "source": "/is-tinder-safe/",
-      "destination": "/tinder-scams.html",
-      "permanent": true
-    },
-    {
-      "source": "/is-tinder-safe.html",
-      "destination": "/tinder-scams.html",
+      "destination": "/is-tinder-safe.html",
       "permanent": true
     },
     {
