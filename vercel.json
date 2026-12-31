@@ -1184,6 +1184,26 @@
       "permanent": true
     },
     {
+      "source": "/romance-scam-statistics",
+      "destination": "/romance-scam-statistics.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-statistics/",
+      "destination": "/romance-scam-statistics.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-red-flag-checklist-printable",
+      "destination": "/romance-scam-red-flag-checklist-printable.html",
+      "permanent": true
+    },
+    {
+      "source": "/romance-scam-red-flag-checklist-printable/",
+      "destination": "/romance-scam-red-flag-checklist-printable.html",
+      "permanent": true
+    },
+    {
       "source": "/dating-app-verification",
       "destination": "/dating-app-verification.html",
       "permanent": true
