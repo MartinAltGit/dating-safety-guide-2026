@@ -164,6 +164,16 @@
       "permanent": true
     },
     {
+      "source": "/red-flags",
+      "destination": "/red-flags.html",
+      "permanent": true
+    },
+    {
+      "source": "/red-flags/",
+      "destination": "/red-flags.html",
+      "permanent": true
+    },
+    {
       "source": "/online-dating-scams",
       "destination": "/online-dating-scams.html",
       "permanent": true
