@@ -49,12 +49,12 @@
   </url>
   <url>
     <loc>https://www.datesafelyguide.com/guides.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://www.datesafelyguide.com/og-brand.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.datesafelyguide.com/sitemap.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.datesafelyguide.com/complete-dating-app-safety-guide.html</loc>
@@ -315,12 +315,12 @@
   </url>
   <url>
     <loc>https://www.datesafelyguide.com/gift-card-scams.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.datesafelyguide.com/senior-dating-scams.html</loc><lastmod>2026-12-31</lastmod>
+    <loc>https://www.datesafelyguide.com/senior-dating-scams.html</loc><lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -335,7 +335,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.datesafelyguide.com/facebook-dating-scams.html</loc><lastmod>2026-12-31</lastmod>
+    <loc>https://www.datesafelyguide.com/facebook-dating-scams.html</loc><lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -350,7 +350,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.datesafelyguide.com/instagram-dating-scams.html</loc><lastmod>2026-12-31</lastmod>
+    <loc>https://www.datesafelyguide.com/instagram-dating-scams.html</loc><lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -485,5 +485,10 @@
     <loc>https://www.datesafelyguide.com/how-to-spot-deepfake-video-call.html</loc>
     <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://www.datesafelyguide.com/images/how-to-spot-deepfake-video-call-hero.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.datesafelyguide.com/celebrity-romance-scams.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://www.datesafelyguide.com/images/celebrity-romance-scams-hero.webp</image:loc></image:image>
   </url>
 </urlset>

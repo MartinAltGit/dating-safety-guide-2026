@@ -1204,6 +1204,16 @@
       "permanent": true
     },
     {
+      "source": "/celebrity-romance-scams",
+      "destination": "/celebrity-romance-scams.html",
+      "permanent": true
+    },
+    {
+      "source": "/celebrity-romance-scams/",
+      "destination": "/celebrity-romance-scams.html",
+      "permanent": true
+    },
+    {
       "source": "/how-to-spot-deepfake-video-call",
       "destination": "/how-to-spot-deepfake-video-call.html",
       "permanent": true
